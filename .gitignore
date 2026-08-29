@@ -13,6 +13,7 @@ client/.vite/
 !.env.example
 *.user
 .vscode/
+.vs/
 
 # Logs and OS files
 *.log
