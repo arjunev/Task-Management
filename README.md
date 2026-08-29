@@ -2,12 +2,15 @@
 
 A full-stack task management application with a React client and an ASP.NET Core Web API using clean architecture and SQL Server.
 
+The project includes the database setup and seed data needed to run the app locally, including the default seeded users for login.
+
 ## Structure
 
 - `server/TaskManagement.Api`: HTTP controllers, JWT configuration, Swagger/OpenAPI
 - `server/TaskManagement.Application`: DTOs and service interfaces
 - `server/TaskManagement.Domain`: entities and enums
 - `server/TaskManagement.Infrastructure`: EF Core SQL Server persistence, seed data, and service implementations
+- `server/TaskManagement.Infrastructure/Data/Migrations`: EF Core migration history for the database schema
 - `client`: React + TypeScript + Vite client
 
 ## Run locally
@@ -31,7 +34,7 @@ dotnet --version
 dotnet ef database update --project server/TaskManagement.Infrastructure --startup-project server/TaskManagement.Api
 ```
 
-The API also applies pending migrations automatically when it starts.
+The API also applies pending migrations automatically when it starts. The database includes seed users for login and task data setup.
 
 3. Start the API:
 
